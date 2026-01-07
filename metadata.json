@@ -1,0 +1,7 @@
+{
+  "name": "Kiwami Converter",
+  "description": "The Ultimate File Transformer - cross-platform, high-performance batch file conversion for images, video, audio, and documents with smart folder automation.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
